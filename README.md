@@ -36,10 +36,6 @@ El proyecto necesita dos archivos Excel ubicados en el mismo directorio que el s
 - `movimientos_sinteticos.xlsx`: datos contables ficticios para pruebas.
 - `banco_sintetico.xlsx`: movimientos bancarios ficticios para pruebas.
 
-Para ejecutar la aplicación:
-
-```bash
-python conciliacion.py'''
 
 
 ## 5. Limitaciones y alcance
