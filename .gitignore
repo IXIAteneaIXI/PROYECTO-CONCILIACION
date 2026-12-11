@@ -1,0 +1,18 @@
+# Entorno virtual
+.venv/
+
+# Archivos temporales Python
+__pycache__/
+*.py[cod]
+
+# Configuraci�n local
+.vscode/
+
+# Archivos Excel
+*.xlsx
+*.xls
+
+# Resultados
+resultados/
+!movimientos_sinteticos.xlsx
+!banco_sintetico.xlsx
