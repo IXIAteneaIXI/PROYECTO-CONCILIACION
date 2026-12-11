@@ -39,7 +39,7 @@ El proyecto necesita dos archivos Excel ubicados en el mismo directorio que el s
 Para ejecutar la aplicación:
 
 ```bash
-python conciliacion.py
+python conciliacion.py'''
 
 
 ## 5. Limitaciones y alcance
